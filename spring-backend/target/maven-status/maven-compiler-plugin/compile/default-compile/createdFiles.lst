@@ -1,0 +1,4 @@
+com\example\contractweb\model\Report.class
+com\example\contractweb\WebController.class
+com\example\contractweb\ContractWebApp.class
+com\example\contractweb\ml\MLClient.class
